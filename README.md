@@ -39,22 +39,22 @@ Frontend: HTML / CSS(bootstrap)
 Template Engine: Django Templates
 
 # 📂 Project Structure
-MotoMart/
-│
-├── manage.py
-├── motomart/
-│   ├── settings.py
-│   ├── urls.py
-│
-├── app/
-│   ├── models.py
-│   ├── views.py
-│   ├── forms.py
-│   ├── templates/
-│
-├── static/
-├── db.sqlite3 / PostgreSQL config
-└── README.md
+    MotoMart/
+    │
+    ├── manage.py
+    ├── motomart/
+    │   ├── settings.py
+    │   ├── urls.py
+    │
+    ├── app/
+    │   ├── models.py
+    │   ├── views.py
+    │   ├── forms.py
+    │   ├── templates/
+    │
+    ├── static/
+    ├── db.sqlite3 / PostgreSQL config
+    └── README.md
 
 ⚙️ Installation Guide
 1️⃣ Clone Repository
